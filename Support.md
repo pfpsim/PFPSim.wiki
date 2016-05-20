@@ -1,0 +1,1 @@
+If you're having problems with PFPSim, please let us know using [the github issue tracker](https://github.com/pfpsim/PFPSim/issues). We'll do our best to address it as quickly as possible!

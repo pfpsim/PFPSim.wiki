@@ -1,0 +1,1 @@
+This project is licensed under the GNU General Public License, version 2. The full license text is [available at gnu.org](http://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html).
